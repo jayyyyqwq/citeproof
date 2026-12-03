@@ -1,0 +1,11 @@
+.env
+*.verdicts.jsonl
+*.exe
+/bin/
+*.audit.jsonl
+*.sqlite
+*.wav
+
+# Local publishing materials
+/linkedin.md
+/github.sh
